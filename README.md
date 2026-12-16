@@ -3,6 +3,9 @@
 
 Backend REST API built with **Node.js, Express, MongoDB Atlas, Mongoose, and JWT authentication**. Replaces a department Excel sheet with a single source of truth for student records.
 
+## Live API
+**Base URL:** https://student-apii.vercel.app
+
 ## Tech Stack
 - Node.js + Express
 - MongoDB Atlas + Mongoose
